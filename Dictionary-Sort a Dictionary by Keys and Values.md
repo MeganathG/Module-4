@@ -30,9 +30,22 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+d = {'b': 'banana', 'a': 'apple', 'c': 'cherry'}
+
+print("Keys in alphabetical order:")
+for i in sorted(d.keys()):
+    print(i)
+
+print("Values in alphabetical order:")
+for i in sorted(d.values()):
+    print(i)
 
 ## Sample Output
+<img width="1242" height="871" alt="image" src="https://github.com/user-attachments/assets/176226c4-ee8f-4401-bdd7-d8c9e381bd17" />
 
 ## Result
+thus the Python program that sorts a dictionary's:
+- Keys in alphabetical order
+- Values in alphabetical order
+was successfully exicuted.
 
